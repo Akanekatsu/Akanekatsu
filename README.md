@@ -23,11 +23,34 @@ I'm Felipe, a developer who enjoys building web applications, Minecraft systems 
 
 <img src="https://skillicons.dev/icons?i=java,javascript,python,nodejs,react,html,css,mysql,git,github" />
 
-<br><br>
+</div>
 
-**Minecraft Development**
+### 🎮 Minecraft Development
 
-`Paper` `Spigot` `Folia` `Fabric` `Velocity` `BungeeCord`
+<div align="center">
+
+**Server Platforms**
+
+`Paper` `Spigot` `Purpur` `Folia` `Fabric`
+
+**Proxy**
+
+`Velocity` `BungeeCord`
+
+**Development**
+
+`Java` `Bukkit API` `Paper API` `NMS` `Packet Handling`
+`Maven` `Gradle`
+
+**Libraries & APIs**
+
+`ProtocolLib` `PlaceholderAPI` `LuckPerms`
+`Adventure API` `MiniMessage` `FAWE`
+
+**Infrastructure**
+
+`MySQL` `Redis` `Server Optimization`
+`Server Security` `Plugin Architecture`
 
 </div>
 
